@@ -34,3 +34,11 @@ Trabaja SOLO en agntiapro-acme. Antes de programar audita ramas y código real, 
 Construir el paquete declarativo con `npm pack ./integration/agente-module --ignore-scripts`. En el macroturno de verificación, instalar el tarball en un consumidor temporal e importar `@agntia-install/agntiapro-acme`. Para revertir el ensayo, quitar la dependencia y restaurar el lockfile desde el punto de partida del consumidor. Los artefactos de servicio usan sus mecanismos nativos. La huella SHA-256 identifica bytes y requiere cotejo con procedencia fiable antes de instalar.
 
 La fixture `lead-airtable-001` reutiliza el escenario sintético de `feat/acme-scaffold-upstream-audit@a0c395e`, con proveedor `mock` y sin adaptador de ingesta.
+
+## Macroturno de verificación · 2026-12-03
+
+- **GO · laboratorio sintético.** Paquete de fixture instalado en consumidor aislado. Se comprobó igualdad entre generaciones, copia independiente y proveedor mock.
+- Base de campaña en GitHub: `4992b5bb526fd0419934ec14980ff4e75f85a4b7`.
+- Evidencia común: Empaquetado npm del módulo declarativo, instalación offline en un consumidor temporal, importación ESM, estados deshabilitados, huellas reproducibles con ficheros sintéticos, rechazo de entradas inválidas y retirada del paquete comprobados.
+- Pendiente: Mantener limitado a laboratorio. Cualquier futura ingesta requiere contrato del host y entorno de laboratorio autorizado.
+- La calificación corresponde al alcance indicado. La integración con el registro y las autorizaciones de agente queda pendiente. Sin cambios de estado en el host, conectores reales ni despliegue.
