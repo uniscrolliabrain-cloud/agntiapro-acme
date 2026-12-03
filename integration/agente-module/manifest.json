@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "agntiapro-acme",
+  "domain": "acme",
+  "version": "0.1.0",
+  "kind": "synthetic-lab",
+  "state": "DECLARED",
+  "enabled": false,
+  "artifacts": [],
+  "sopReferences": [
+    "docs/06-CAMPANAS.md"
+  ],
+  "capabilitySources": [
+    "docs/02-CONTRATOS-INGESTA.md",
+    "docs/03-TIEMPO-Y-ESCENARIOS.md"
+  ],
+  "capabilities": [],
+  "connectors": []
+}
